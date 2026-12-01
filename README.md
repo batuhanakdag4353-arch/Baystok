@@ -1,0 +1,2 @@
+# Baystok
+Stok  Sayımı
