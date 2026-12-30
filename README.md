@@ -1,6 +1,6 @@
 # baystok
 
-A new Flutter project.
+A Stok Sayım uygulamasıdır.
 
 ## Getting Started
 
